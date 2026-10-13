@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 2,
-	"VersionName": "2.0.0",
+	"Version": 3,
+	"VersionName": "2.0.1",
 	"FriendlyName": "TensorFlow",
 	"Description": "TensorFlow and Keras from Blueprints and C++: Python scripts run out of process in an embedded Python with a per-project venv (PythonCLI). Train, predict, stream render targets and audio.",
 	"Category": "Computing",
