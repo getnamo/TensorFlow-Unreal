@@ -5,7 +5,7 @@
 
 [<img src="https://i.imgur.com/qn73w1u.png" alt="badge" width="100"/>](https://www.unrealengine.com/en-US/blog/epic-megagrants-reaches-13-million-milestone-in-2019)
 
-[TensorFlow](https://www.tensorflow.org/) and [Keras](https://keras.io/) for [Unreal Engine](https://www.unrealengine.com) 5.8, from Blueprints and C++. You write the model in Python. The plugin runs it, trains it, feeds it inputs, render targets and audio, and returns results and events to Unreal.
+[TensorFlow](https://www.tensorflow.org/) and [Keras](https://keras.io/) for [Unreal Engine](https://www.unrealengine.com) 5.9, from Blueprints and C++. You write the model in Python. The plugin runs it, trains it, feeds it inputs, render targets and audio, and returns results and events to Unreal.
 
 **2.0 is a re-architecture**
 - Python runs out of process, in an embedded interpreter with a per-project virtual environment, through [PythonCLI](https://github.com/getnamo/PythonCLI-Unreal) on top of [CLISystem](https://github.com/getnamo/CLISystem-Unreal).

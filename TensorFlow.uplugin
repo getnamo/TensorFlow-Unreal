@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 3,
-	"VersionName": "2.0.1",
+	"Version": 4,
+	"VersionName": "2.1.0",
 	"FriendlyName": "TensorFlow",
 	"Description": "TensorFlow and Keras from Blueprints and C++: Python scripts run out of process in an embedded Python with a per-project venv (PythonCLI). Train, predict, stream render targets and audio.",
 	"Category": "Computing",
@@ -10,7 +10,7 @@
 	"DocsURL": "https://github.com/getnamo/TensorFlow-Unreal",
 	"MarketplaceURL": "",
 	"SupportURL": "https://github.com/getnamo/TensorFlow-Unreal/issues",
-	"EngineVersion": "5.8.0",
+	"EngineVersion": "5.9.0",
 	"CanContainContent": true,
 	"IsBetaVersion": true,
 	"IsExperimentalVersion": false,
